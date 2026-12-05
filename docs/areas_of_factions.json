@@ -1,0 +1,895 @@
+[
+ {
+  "faction": "Безымянные",
+  "sid": "204-gamedata.base",
+  "relation": 100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Противники Рабства",
+  "sid": "58697-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Мятежные мечники 1532900-__world reactions",
+  "sid": "NE.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Хозяева невольников",
+  "sid": "97613-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Рыболюды",
+  "sid": "96359-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 3,
+  "no_go": 0,
+  "home_locations": [
+   "Bonefields",
+   "Cheaters Run",
+   "Fishman Island"
+  ]
+ },
+ {
+  "faction": "Гопники",
+  "sid": "1534558-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Мародёры",
+  "sid": "95512-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Ниндзя Чёрной Пустыни",
+  "sid": "66292-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Неисправные",
+  "sid": "64918-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Крабовые налётчики",
+  "sid": "62806-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Ящеры",
+  "sid": "58701-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Легион скелетов",
+  "sid": "57737-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Волки",
+  "sid": "56128-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Бандиты Горрилло",
+  "sid": "96261-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Крабы",
+  "sid": "56108-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Мегагород",
+  "sid": "56101-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Рвачи",
+  "sid": "56098-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Гориллы",
+  "sid": "51813-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Красные сабли",
+  "sid": "51652-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 14,
+  "home_locations": []
+ },
+ {
+  "faction": "Изгои Святой Нации",
+  "sid": "42022-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Рабы Возрождения",
+  "sid": "49392-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Древние руины",
+  "sid": "48671-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Рабы",
+  "sid": "57740-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Охотники на рабов",
+  "sid": "55101-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Кочевники",
+  "sid": "42097-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 21,
+  "no_go": 26,
+  "home_locations": [
+   "Bast",
+   "Dreg",
+   "Flats Lagoon",
+   "Heng",
+   "Northern Coast",
+   "Okran's Gulf",
+   "Okran's Pride",
+   "Okran's Valley",
+   "Purple Sands",
+   "Shem",
+   "Shun",
+   "Sinkuun",
+   "Skinner's Roam",
+   "South Wetlands",
+   "Stenn Desert",
+   "Stobe's Garden",
+   "The Great Desert",
+   "The Hook",
+   "The Outlands",
+   "The Swamp",
+   "Vain"
+  ]
+ },
+ {
+  "faction": "Машинисты",
+  "sid": "50358-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Кожаные бандиты",
+  "sid": "63028-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 3,
+  "home_locations": []
+ },
+ {
+  "faction": "Верещащие бандиты",
+  "sid": "42235-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Противники рабства",
+  "sid": "58229-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Южный улей",
+  "sid": "56777-Dialogue.mod",
+  "relation": -50.0,
+  "home_areas": 0,
+  "no_go": 7,
+  "home_locations": []
+ },
+ {
+  "faction": "Мятежные фермеры",
+  "sid": "54297-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Избранный Крала",
+  "sid": "51357-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 2,
+  "no_go": 9,
+  "home_locations": [
+   "Spider Plains",
+   "Stenn Desert"
+  ]
+ },
+ {
+  "faction": "Республика Тертиус",
+  "sid": "15579-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Скитальцы",
+  "sid": "51707-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Серодёры",
+  "sid": "48791-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Два клинка",
+  "sid": "48760-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Изгнанники ВИ",
+  "sid": "1533874-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Окраниты",
+  "sid": "46241-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Каменные крысы",
+  "sid": "48753-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 7,
+  "home_locations": []
+ },
+ {
+  "faction": "Клан Белой Брови",
+  "sid": "18011-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Гончие",
+  "sid": "48814-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 11,
+  "home_locations": []
+ },
+ {
+  "faction": "Крикуны MkII",
+  "sid": "1533505-Newwworld.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Ползучая мышь",
+  "sid": "97574-Newwworld.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Обжимка",
+  "sid": "65263-Newwworld.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Безродный",
+  "sid": "18891-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Руины поймы",
+  "sid": "48708-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Изгои",
+  "sid": "5442-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Луговые пираты",
+  "sid": "96175-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 2,
+  "home_locations": []
+ },
+ {
+  "faction": "Скелетные бандиты",
+  "sid": "62792-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Разбойники",
+  "sid": "62805-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Нет фракции",
+  "sid": "nofac",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Имперские селяне",
+  "sid": "51646-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Черновёртыши",
+  "sid": "48743-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Скелеты",
+  "sid": "42088-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Рыбак",
+  "sid": "1209-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Бродяги",
+  "sid": "96156-rebirth.mod",
+  "relation": -10.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Болотные твари",
+  "sid": "51811-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 2,
+  "no_go": 0,
+  "home_locations": [
+   "South Wetlands",
+   "The Swamp"
+  ]
+ },
+ {
+  "faction": "Святая Нация",
+  "sid": "1083-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 4,
+  "no_go": 24,
+  "home_locations": [
+   "Arm of Okran",
+   "Okran's Gulf",
+   "Okran's Pride",
+   "Okran's Valley"
+  ]
+ },
+ {
+  "faction": "Гильдия наёмников",
+  "sid": "1214-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Брускоголовые МкII",
+  "sid": "66532-Newwworld.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Пауки",
+  "sid": "51331-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 1,
+  "no_go": 0,
+  "home_locations": [
+   "Arach"
+  ]
+ },
+ {
+  "faction": "Рабовладельцы",
+  "sid": "1084-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Скелеты МкII",
+  "sid": "65268-Newwworld.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Болотники",
+  "sid": "41162-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Воры шиноби",
+  "sid": "14491-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Техохотники",
+  "sid": "1233-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Разбитые города",
+  "sid": "18897-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Вторая империя",
+  "sid": "49356-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Чёрный пёс",
+  "sid": "56644-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Ниндзя торговцы",
+  "sid": "40551-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Дохлокот",
+  "sid": "513-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Старые машины",
+  "sid": "42085-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Берсерки",
+  "sid": "42257-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Имперские Лорды",
+  "sid": "1087-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Культ проповедника",
+  "sid": "97072-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Туманники",
+  "sid": "18893-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 1,
+  "home_locations": []
+ },
+ {
+  "faction": "Вольные купцы",
+  "sid": "1229-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 2,
+  "no_go": 8,
+  "home_locations": [
+   "Heng",
+   "The Great Desert"
+  ]
+ },
+ {
+  "faction": "Охотники на людей",
+  "sid": "54587-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Песчаные ниндзя",
+  "sid": "1085-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Гильдия Торговцев",
+  "sid": "1088-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 2,
+  "no_go": 30,
+  "home_locations": [
+   "Heng",
+   "The Great Desert"
+  ]
+ },
+ {
+  "faction": "Пыльные бандиты",
+  "sid": "200-gamedata.base",
+  "relation": -10.0,
+  "home_areas": 1,
+  "no_go": 2,
+  "home_locations": [
+   "Border Zone"
+  ]
+ },
+ {
+  "faction": "Старая Империя",
+  "sid": "14459-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Лига Союзных Героев",
+  "sid": "42264-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Травоядные",
+  "sid": "40544-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Королевство шеков 11624-Dialogue",
+  "sid": "(10).mod",
+  "relation": 0.0,
+  "home_areas": 2,
+  "no_go": 3,
+  "home_locations": [
+   "Spider Plains",
+   "Stenn Desert"
+  ]
+ },
+ {
+  "faction": "Ниндзя Чёрного Дракона",
+  "sid": "18007-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Людоеды",
+  "sid": "518-gamedata.base",
+  "relation": -100.0,
+  "home_areas": 2,
+  "no_go": 7,
+  "home_locations": [
+   "Cannibal Plains",
+   "Darkfinger"
+  ]
+ },
+ {
+  "faction": "Полиция",
+  "sid": "2607-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Изгои Ямусы        1532482-__May 18",
+  "sid": "2.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "generation template",
+  "sid": "GENERATION_TEMPLATE_FACTION",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Голодные бандиты",
+  "sid": "1305-gamedata.base",
+  "relation": -10.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Груда костей",
+  "sid": "56595-Dialogue.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 9,
+  "home_locations": []
+ },
+ {
+  "faction": "Западный Улей",
+  "sid": "18000-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 1,
+  "no_go": 12,
+  "home_locations": [
+   "Vain"
+  ]
+ },
+ {
+  "faction": "Охотники за наградой",
+  "sid": "14508-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Живоглоты",
+  "sid": "51812-rebirth.mod",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Союзные Города",
+  "sid": "defaultEmpireFactionSID",
+  "relation": 0.0,
+  "home_areas": 3,
+  "no_go": 37,
+  "home_locations": [
+   "Heng",
+   "Stormgap Coast",
+   "The Great Desert"
+  ]
+ },
+ {
+  "faction": "Наёмная полиция",
+  "sid": "1171-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Храм правды",
+  "sid": "1086-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Охотники на людоедов",
+  "sid": "16855-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Болотные ниндзя",
+  "sid": "51638-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 1,
+  "no_go": 6,
+  "home_locations": [
+   "South Wetlands"
+  ]
+ },
+ {
+  "faction": "Живность",
+  "sid": "3943-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Ниндзя отщепенцы",
+  "sid": "49377-rebirth.mod",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Гильдия медиков",
+  "sid": "1234-gamedata.base",
+  "relation": 0.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ },
+ {
+  "faction": "Кровавые налётчики",
+  "sid": "16860-gamedata.base",
+  "relation": -100.0,
+  "home_areas": 0,
+  "no_go": 0,
+  "home_locations": []
+ }
+]

@@ -1,0 +1,732 @@
+{
+ "scale": "-2 hurts deeply .. +2 delights",
+ "races": {
+  "Greenlander": {
+   "slavery": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": -1,
+    "source": "text"
+   },
+   "killing": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": -1,
+    "source": "text"
+   },
+   "strict_law": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "religion": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": 1,
+    "source": "text"
+   },
+   "duels": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 1,
+    "source": "text"
+   },
+   "science": {
+    "value": 2,
+    "source": "text"
+   },
+   "service": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": -1,
+    "source": "text"
+   },
+   "suppressing_weak": {
+    "value": -1,
+    "source": "inferred"
+   }
+  },
+  "Scorchlander": {
+   "slavery": {
+    "value": -2,
+    "source": "text"
+   },
+   "cannibalism": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": -1,
+    "source": "text"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": -2,
+    "source": "text"
+   },
+   "freedom": {
+    "value": 2,
+    "source": "text"
+   },
+   "religion": {
+    "value": -2,
+    "source": "text"
+   },
+   "free_trade": {
+    "value": 2,
+    "source": "text"
+   },
+   "duels": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 2,
+    "source": "text"
+   },
+   "science": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "service": {
+    "value": -1,
+    "source": "text"
+   },
+   "hospitality": {
+    "value": 2,
+    "source": "text"
+   },
+   "outsiders": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": -1,
+    "source": "inferred"
+   }
+  },
+  "Shek": {
+   "slavery": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 0,
+    "source": "text"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "text"
+   },
+   "strict_law": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "religion": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": 0,
+    "source": "text"
+   },
+   "duels": {
+    "value": 2,
+    "source": "text"
+   },
+   "craft": {
+    "value": 0,
+    "source": "text"
+   },
+   "science": {
+    "value": -1,
+    "source": "text"
+   },
+   "service": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": 0,
+    "source": "inferred"
+   }
+  },
+  "Hive Worker Drone": {
+   "slavery": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": 2,
+    "source": "text"
+   },
+   "freedom": {
+    "value": -1,
+    "source": "text"
+   },
+   "religion": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "science": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "service": {
+    "value": 2,
+    "source": "text"
+   },
+   "hospitality": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": -1,
+    "source": "inferred"
+   }
+  },
+  "Hive Soldier Drone": {
+   "slavery": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": 2,
+    "source": "text"
+   },
+   "freedom": {
+    "value": -1,
+    "source": "text"
+   },
+   "religion": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "science": {
+    "value": -1,
+    "source": "text"
+   },
+   "service": {
+    "value": 1,
+    "source": "text"
+   },
+   "hospitality": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": 0,
+    "source": "text"
+   }
+  },
+  "Hive Prince": {
+   "slavery": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": 1,
+    "source": "text"
+   },
+   "religion": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "science": {
+    "value": 2,
+    "source": "text"
+   },
+   "service": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": 0,
+    "source": "inferred"
+   }
+  },
+  "Skeleton": {
+   "slavery": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": 0,
+    "source": "text"
+   },
+   "theft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 0,
+    "source": "text"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "text"
+   },
+   "strict_law": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "religion": {
+    "value": 0,
+    "source": "text"
+   },
+   "free_trade": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 1,
+    "source": "text"
+   },
+   "craft": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "science": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "service": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": 1,
+    "source": "text"
+   },
+   "outsiders": {
+    "value": 2,
+    "source": "text"
+   },
+   "suppressing_weak": {
+    "value": -1,
+    "source": "inferred"
+   }
+  },
+  "Southern Hive": {
+   "slavery": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": 2,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "religion": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "science": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "service": {
+    "value": 2,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": 1,
+    "source": "inferred"
+   }
+  },
+  "Deadhive (Fogmen)": {
+   "slavery": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "religion": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "science": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "service": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": 1,
+    "source": "inferred"
+   }
+  },
+  "Cannibal": {
+   "slavery": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": 2,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "religion": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 1,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "science": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "service": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": 1,
+    "source": "inferred"
+   }
+  },
+  "Fishman": {
+   "slavery": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "cannibalism": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "theft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "killing": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "weapons_in_town": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "strict_law": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "freedom": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "religion": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "free_trade": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "duels": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "craft": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "science": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "service": {
+    "value": 0,
+    "source": "inferred"
+   },
+   "hospitality": {
+    "value": -1,
+    "source": "inferred"
+   },
+   "outsiders": {
+    "value": -2,
+    "source": "inferred"
+   },
+   "suppressing_weak": {
+    "value": 0,
+    "source": "inferred"
+   }
+  }
+ },
+ "note": "Races with game text: Greenlander..Skeleton (see RACES.md). Southern Hive, Deadhive, Cannibal, Fishman: inferred from wiki behaviour (RACES_WIKI.md). Animals are not modelled here."
+}

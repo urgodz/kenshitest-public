@@ -1,0 +1,1073 @@
+{
+ "size": [
+  256,
+  256
+ ],
+ "areas": [
+  {
+   "name": "NONE",
+   "index": 0,
+   "pixels": 21368,
+   "bbox": [
+    0,
+    0,
+    255,
+    255
+   ],
+   "centroid": [
+    129.4,
+    121.6
+   ]
+  },
+  {
+   "name": "The Great Desert",
+   "index": 13132800,
+   "pixels": 2924,
+   "bbox": [
+    132,
+    14,
+    206,
+    85
+   ],
+   "centroid": [
+    173.1,
+    50.2
+   ]
+  },
+  {
+   "name": "The Swamp",
+   "index": 16744576,
+   "pixels": 1560,
+   "bbox": [
+    64,
+    143,
+    111,
+    196
+   ],
+   "centroid": [
+    89.9,
+    168.7
+   ]
+  },
+  {
+   "name": "The Hook",
+   "index": 302080,
+   "pixels": 1533,
+   "bbox": [
+    36,
+    203,
+    106,
+    248
+   ],
+   "centroid": [
+    65.4,
+    222.9
+   ]
+  },
+  {
+   "name": "Stobe's Gamble",
+   "index": 3302500,
+   "pixels": 1471,
+   "bbox": [
+    150,
+    153,
+    196,
+    204
+   ],
+   "centroid": [
+    176.8,
+    172.7
+   ]
+  },
+  {
+   "name": "Shun",
+   "index": 273452,
+   "pixels": 1389,
+   "bbox": [
+    0,
+    178,
+    53,
+    226
+   ],
+   "centroid": [
+    27.2,
+    202.8
+   ]
+  },
+  {
+   "name": "Bonefields",
+   "index": 16752640,
+   "pixels": 1384,
+   "bbox": [
+    106,
+    167,
+    152,
+    225
+   ],
+   "centroid": [
+    131.7,
+    200.8
+   ]
+  },
+  {
+   "name": "Vain",
+   "index": 65535,
+   "pixels": 1337,
+   "bbox": [
+    12,
+    105,
+    75,
+    158
+   ],
+   "centroid": [
+    39.3,
+    129.8
+   ]
+  },
+  {
+   "name": "Venge",
+   "index": 6566400,
+   "pixels": 1292,
+   "bbox": [
+    131,
+    124,
+    185,
+    160
+   ],
+   "centroid": [
+    157.8,
+    142.8
+   ]
+  },
+  {
+   "name": "Border Zone",
+   "index": 16711680,
+   "pixels": 1090,
+   "bbox": [
+    65,
+    117,
+    109,
+    160
+   ],
+   "centroid": [
+    87.3,
+    134.3
+   ]
+  },
+  {
+   "name": "Heng",
+   "index": 16732205,
+   "pixels": 1078,
+   "bbox": [
+    157,
+    61,
+    210,
+    103
+   ],
+   "centroid": [
+    182.0,
+    84.2
+   ]
+  },
+  {
+   "name": "Ashlands",
+   "index": 4942966,
+   "pixels": 1057,
+   "bbox": [
+    199,
+    201,
+    231,
+    242
+   ],
+   "centroid": [
+    213.3,
+    220.5
+   ]
+  },
+  {
+   "name": "Leviathan Coast",
+   "index": 12477520,
+   "pixels": 1010,
+   "bbox": [
+    31,
+    0,
+    85,
+    33
+   ],
+   "centroid": [
+    58.8,
+    13.9
+   ]
+  },
+  {
+   "name": "Dreg",
+   "index": 6566500,
+   "pixels": 907,
+   "bbox": [
+    21,
+    73,
+    64,
+    126
+   ],
+   "centroid": [
+    43.3,
+    99.1
+   ]
+  },
+  {
+   "name": "Spider Plains",
+   "index": 5938176,
+   "pixels": 865,
+   "bbox": [
+    24,
+    156,
+    75,
+    188
+   ],
+   "centroid": [
+    50.7,
+    171.8
+   ]
+  },
+  {
+   "name": "Stobe's Garden",
+   "index": 15137450,
+   "pixels": 862,
+   "bbox": [
+    196,
+    142,
+    232,
+    174
+   ],
+   "centroid": [
+    215.3,
+    158.3
+   ]
+  },
+  {
+   "name": "Okran's Gulf",
+   "index": 16737280,
+   "pixels": 856,
+   "bbox": [
+    64,
+    74,
+    95,
+    121
+   ],
+   "centroid": [
+    78.7,
+    100.6
+   ]
+  },
+  {
+   "name": "Skinner's Roam",
+   "index": 1638521,
+   "pixels": 817,
+   "bbox": [
+    96,
+    86,
+    127,
+    138
+   ],
+   "centroid": [
+    113.7,
+    115.0
+   ]
+  },
+  {
+   "name": "Skimsands",
+   "index": 25650,
+   "pixels": 783,
+   "bbox": [
+    118,
+    61,
+    161,
+    104
+   ],
+   "centroid": [
+    138.5,
+    82.7
+   ]
+  },
+  {
+   "name": "Greyshelf",
+   "index": 6937709,
+   "pixels": 777,
+   "bbox": [
+    149,
+    176,
+    184,
+    216
+   ],
+   "centroid": [
+    165.6,
+    198.8
+   ]
+  },
+  {
+   "name": "Cannibal Plains",
+   "index": 12829635,
+   "pixels": 776,
+   "bbox": [
+    61,
+    16,
+    95,
+    50
+   ],
+   "centroid": [
+    78.7,
+    33.3
+   ]
+  },
+  {
+   "name": "Shem",
+   "index": 8217680,
+   "pixels": 765,
+   "bbox": [
+    105,
+    130,
+    142,
+    168
+   ],
+   "centroid": [
+    123.3,
+    148.3
+   ]
+  },
+  {
+   "name": "Stenn Desert",
+   "index": 2113664,
+   "pixels": 764,
+   "bbox": [
+    37,
+    132,
+    67,
+    164
+   ],
+   "centroid": [
+    51.8,
+    148.5
+   ]
+  },
+  {
+   "name": "The Pits East",
+   "index": 8569438,
+   "pixels": 743,
+   "bbox": [
+    224,
+    170,
+    255,
+    199
+   ],
+   "centroid": [
+    237.5,
+    183.3
+   ]
+  },
+  {
+   "name": "The Outlands",
+   "index": 3289650,
+   "pixels": 729,
+   "bbox": [
+    183,
+    113,
+    231,
+    152
+   ],
+   "centroid": [
+    208.3,
+    133.6
+   ]
+  },
+  {
+   "name": "Royal Valley",
+   "index": 13491309,
+   "pixels": 705,
+   "bbox": [
+    142,
+    192,
+    182,
+    233
+   ],
+   "centroid": [
+    158.0,
+    217.1
+   ]
+  },
+  {
+   "name": "Sinkuun",
+   "index": 16720000,
+   "pixels": 699,
+   "bbox": [
+    126,
+    1,
+    158,
+    41
+   ],
+   "centroid": [
+    144.7,
+    22.2
+   ]
+  },
+  {
+   "name": "South Wetlands",
+   "index": 5921460,
+   "pixels": 698,
+   "bbox": [
+    66,
+    183,
+    105,
+    209
+   ],
+   "centroid": [
+    84.9,
+    196.9
+   ]
+  },
+  {
+   "name": "Stormgap Coast",
+   "index": 5918740,
+   "pixels": 668,
+   "bbox": [
+    168,
+    112,
+    228,
+    137
+   ],
+   "centroid": [
+    197.1,
+    123.1
+   ]
+  },
+  {
+   "name": "Howler Maze",
+   "index": 3963000,
+   "pixels": 657,
+   "bbox": [
+    190,
+    77,
+    218,
+    112
+   ],
+   "centroid": [
+    204.5,
+    95.3
+   ]
+  },
+  {
+   "name": "Greenbeach",
+   "index": 13120200,
+   "pixels": 657,
+   "bbox": [
+    225,
+    126,
+    255,
+    171
+   ],
+   "centroid": [
+    240.1,
+    152.2
+   ]
+  },
+  {
+   "name": "Floodlands",
+   "index": 5944575,
+   "pixels": 616,
+   "bbox": [
+    64,
+    43,
+    89,
+    74
+   ],
+   "centroid": [
+    76.7,
+    59.1
+   ]
+  },
+  {
+   "name": "Fog Islands",
+   "index": 65280,
+   "pixels": 594,
+   "bbox": [
+    45,
+    74,
+    73,
+    109
+   ],
+   "centroid": [
+    57.7,
+    95.2
+   ]
+  },
+  {
+   "name": "Okran's Pride",
+   "index": 7890005,
+   "pixels": 584,
+   "bbox": [
+    83,
+    77,
+    114,
+    118
+   ],
+   "centroid": [
+    97.3,
+    97.6
+   ]
+  },
+  {
+   "name": "Bast",
+   "index": 7820,
+   "pixels": 551,
+   "bbox": [
+    122,
+    38,
+    151,
+    63
+   ],
+   "centroid": [
+    137.0,
+    48.8
+   ]
+  },
+  {
+   "name": "Sonorous Dark",
+   "index": 5928523,
+   "pixels": 537,
+   "bbox": [
+    180,
+    195,
+    203,
+    231
+   ],
+   "centroid": [
+    192.8,
+    213.3
+   ]
+  },
+  {
+   "name": "Deadlands",
+   "index": 6579455,
+   "pixels": 533,
+   "bbox": [
+    122,
+    104,
+    144,
+    133
+   ],
+   "centroid": [
+    133.4,
+    117.2
+   ]
+  },
+  {
+   "name": "Darkfinger",
+   "index": 6653439,
+   "pixels": 520,
+   "bbox": [
+    109,
+    3,
+    134,
+    33
+   ],
+   "centroid": [
+    120.8,
+    18.8
+   ]
+  },
+  {
+   "name": "Burning Forest",
+   "index": 696420,
+   "pixels": 462,
+   "bbox": [
+    106,
+    159,
+    124,
+    184
+   ],
+   "centroid": [
+    115.1,
+    171.3
+   ]
+  },
+  {
+   "name": "Cheaters Run",
+   "index": 696575,
+   "pixels": 454,
+   "bbox": [
+    142,
+    222,
+    181,
+    248
+   ],
+   "centroid": [
+    162.1,
+    235.0
+   ]
+  },
+  {
+   "name": "Flats Lagoon",
+   "index": 8217600,
+   "pixels": 452,
+   "bbox": [
+    132,
+    156,
+    165,
+    182
+   ],
+   "centroid": [
+    145.4,
+    170.9
+   ]
+  },
+  {
+   "name": "Forbidden Isle",
+   "index": 7232070,
+   "pixels": 449,
+   "bbox": [
+    228,
+    94,
+    255,
+    123
+   ],
+   "centroid": [
+    243.8,
+    110.4
+   ]
+  },
+  {
+   "name": "The Iron Trail",
+   "index": 3289700,
+   "pixels": 425,
+   "bbox": [
+    20,
+    19,
+    64,
+    44
+   ],
+   "centroid": [
+    41.9,
+    29.1
+   ]
+  },
+  {
+   "name": "The Pits",
+   "index": 14548992,
+   "pixels": 422,
+   "bbox": [
+    200,
+    173,
+    223,
+    200
+   ],
+   "centroid": [
+    214.5,
+    187.7
+   ]
+  },
+  {
+   "name": "Arm of Okran",
+   "index": 53900,
+   "pixels": 406,
+   "bbox": [
+    97,
+    47,
+    127,
+    85
+   ],
+   "centroid": [
+    110.2,
+    64.1
+   ]
+  },
+  {
+   "name": "Gut",
+   "index": 1951926,
+   "pixels": 403,
+   "bbox": [
+    172,
+    99,
+    198,
+    119
+   ],
+   "centroid": [
+    184.7,
+    110.8
+   ]
+  },
+  {
+   "name": "Okran's Valley",
+   "index": 15137470,
+   "pixels": 402,
+   "bbox": [
+    103,
+    47,
+    127,
+    82
+   ],
+   "centroid": [
+    111.9,
+    63.8
+   ]
+  },
+  {
+   "name": "The Eye",
+   "index": 9881650,
+   "pixels": 380,
+   "bbox": [
+    151,
+    99,
+    172,
+    123
+   ],
+   "centroid": [
+    163.2,
+    109.8
+   ]
+  },
+  {
+   "name": "Northern Coast",
+   "index": 8388863,
+   "pixels": 358,
+   "bbox": [
+    94,
+    27,
+    127,
+    47
+   ],
+   "centroid": [
+    110.9,
+    38.8
+   ]
+  },
+  {
+   "name": "Arach",
+   "index": 4210816,
+   "pixels": 355,
+   "bbox": [
+    15,
+    172,
+    39,
+    192
+   ],
+   "centroid": [
+    26.7,
+    182.2
+   ]
+  },
+  {
+   "name": "Iron Valleys",
+   "index": 11187340,
+   "pixels": 314,
+   "bbox": [
+    116,
+    88,
+    140,
+    107
+   ],
+   "centroid": [
+    127.1,
+    97.0
+   ]
+  },
+  {
+   "name": "High Bonefields",
+   "index": 12464650,
+   "pixels": 313,
+   "bbox": [
+    105,
+    185,
+    128,
+    208
+   ],
+   "centroid": [
+    114.2,
+    194.5
+   ]
+  },
+  {
+   "name": "Fishman Island",
+   "index": 8543838,
+   "pixels": 312,
+   "bbox": [
+    111,
+    223,
+    134,
+    243
+   ],
+   "centroid": [
+    121.5,
+    233.1
+   ]
+  },
+  {
+   "name": "The Crater",
+   "index": 255,
+   "pixels": 308,
+   "bbox": [
+    46,
+    189,
+    65,
+    210
+   ],
+   "centroid": [
+    55.6,
+    200.1
+   ]
+  },
+  {
+   "name": "Hidden Forest",
+   "index": 8217725,
+   "pixels": 307,
+   "bbox": [
+    88,
+    38,
+    103,
+    68
+   ],
+   "centroid": [
+    94.7,
+    52.7
+   ]
+  },
+  {
+   "name": "Purple Sands",
+   "index": 5596190,
+   "pixels": 303,
+   "bbox": [
+    46,
+    37,
+    64,
+    57
+   ],
+   "centroid": [
+    53.5,
+    47.6
+   ]
+  },
+  {
+   "name": "The Unwanted Zone",
+   "index": 9856200,
+   "pixels": 300,
+   "bbox": [
+    183,
+    137,
+    205,
+    153
+   ],
+   "centroid": [
+    193.4,
+    144.7
+   ]
+  },
+  {
+   "name": "The Crags",
+   "index": 2933342,
+   "pixels": 298,
+   "bbox": [
+    195,
+    169,
+    217,
+    189
+   ],
+   "centroid": [
+    203.6,
+    177.3
+   ]
+  },
+  {
+   "name": "NONE",
+   "index": 3316121,
+   "pixels": 272,
+   "bbox": [
+    215,
+    77,
+    239,
+    114
+   ],
+   "centroid": [
+    225.4,
+    92.2
+   ]
+  },
+  {
+   "name": "Grey Desert",
+   "index": 6490567,
+   "pixels": 236,
+   "bbox": [
+    143,
+    110,
+    159,
+    127
+   ],
+   "centroid": [
+    150.4,
+    118.8
+   ]
+  },
+  {
+   "name": "The Shrieking Forest",
+   "index": 8560740,
+   "pixels": 210,
+   "bbox": [
+    47,
+    55,
+    63,
+    74
+   ],
+   "centroid": [
+    55.9,
+    62.7
+   ]
+  },
+  {
+   "name": "Berserker Country",
+   "index": 39167,
+   "pixels": 190,
+   "bbox": [
+    35,
+    43,
+    47,
+    62
+   ],
+   "centroid": [
+    40.9,
+    52.9
+   ]
+  },
+  {
+   "name": "Watcher's Rim",
+   "index": 10637474,
+   "pixels": 152,
+   "bbox": [
+    16,
+    169,
+    41,
+    192
+   ],
+   "centroid": [
+    29.4,
+    177.8
+   ]
+  },
+  {
+   "name": "Rebirth",
+   "index": 4641420,
+   "pixels": 142,
+   "bbox": [
+    82,
+    70,
+    95,
+    84
+   ],
+   "centroid": [
+    87.5,
+    77.0
+   ]
+  },
+  {
+   "name": "Spine Canyon",
+   "index": 8524800,
+   "pixels": 140,
+   "bbox": [
+    132,
+    64,
+    151,
+    87
+   ],
+   "centroid": [
+    142.9,
+    75.7
+   ]
+  },
+  {
+   "name": "The Grid",
+   "index": 16722560,
+   "pixels": 122,
+   "bbox": [
+    55,
+    182,
+    67,
+    196
+   ],
+   "centroid": [
+    62.3,
+    188.6
+   ]
+  },
+  {
+   "name": "Sniper Valley",
+   "index": 11517450,
+   "pixels": 119,
+   "bbox": [
+    184,
+    189,
+    199,
+    203
+   ],
+   "centroid": [
+    190.9,
+    195.2
+   ]
+  },
+  {
+   "name": "The Black Desert",
+   "index": 299909,
+   "pixels": 116,
+   "bbox": [
+    140,
+    96,
+    151,
+    110
+   ],
+   "centroid": [
+    145.4,
+    102.9
+   ]
+  },
+  {
+   "name": "Raptor Island",
+   "index": 6604900,
+   "pixels": 115,
+   "bbox": [
+    19,
+    67,
+    35,
+    78
+   ],
+   "centroid": [
+    26.7,
+    72.3
+   ]
+  },
+  {
+   "name": "Wend",
+   "index": 10163200,
+   "pixels": 113,
+   "bbox": [
+    89,
+    68,
+    102,
+    86
+   ],
+   "centroid": [
+    97.0,
+    75.6
+   ]
+  },
+  {
+   "name": "Obedience",
+   "index": 12487870,
+   "pixels": 30,
+   "bbox": [
+    62,
+    75,
+    66,
+    80
+   ],
+   "centroid": [
+    64.0,
+    77.5
+   ]
+  }
+ ]
+}

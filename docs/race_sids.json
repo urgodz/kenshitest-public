@@ -1,0 +1,272 @@
+[
+ {
+  "sid": "57773-Newwworld.mod",
+  "name": "----edad",
+  "playable": true
+ },
+ {
+  "sid": "1532523-rebirth.mod",
+  "name": "Alpha Fishman",
+  "playable": true
+ },
+ {
+  "sid": "1532526-Newwworld Plus.mod",
+  "name": "Alpha Fishman",
+  "playable": true
+ },
+ {
+  "sid": "96800-Newwworld.mod",
+  "name": "Flayed Man",
+  "playable": true
+ },
+ {
+  "sid": "96904-Newwworld.mod",
+  "name": "Flayed Woman",
+  "playable": true
+ },
+ {
+  "sid": "17-gamedata.quack",
+  "name": "Greenlander",
+  "playable": true
+ },
+ {
+  "sid": "5346-stick_people.mod",
+  "name": "Hive Prince",
+  "playable": true
+ },
+ {
+  "sid": "18961-gamedata.base",
+  "name": "Hive Soldier Drone",
+  "playable": true
+ },
+ {
+  "sid": "18917-small_changes_otto.mod",
+  "name": "Hive Tall Head",
+  "playable": true
+ },
+ {
+  "sid": "18960-gamedata.base",
+  "name": "Hive Worker Drone",
+  "playable": true
+ },
+ {
+  "sid": "1532524-rebirth.mod",
+  "name": "King Fishman",
+  "playable": true
+ },
+ {
+  "sid": "18019-gamedata.base",
+  "name": "Scorchlander",
+  "playable": true
+ },
+ {
+  "sid": "5276-chareditor.mod",
+  "name": "Shek",
+  "playable": true
+ },
+ {
+  "sid": "17946-stick_people.mod",
+  "name": "Skeleton",
+  "playable": true
+ },
+ {
+  "sid": "2860-gamedata.base",
+  "name": "Beak Thing",
+  "playable": false
+ },
+ {
+  "sid": "56112-Newwworld.mod",
+  "name": "Big-Bones",
+  "playable": false
+ },
+ {
+  "sid": "55668-rebirth.mod",
+  "name": "Black Gorillo",
+  "playable": false
+ },
+ {
+  "sid": "3976-gamedata.base",
+  "name": "Bonedog",
+  "playable": false
+ },
+ {
+  "sid": "66294-Newwworld.mod",
+  "name": "Boneyard Wolf",
+  "playable": false
+ },
+ {
+  "sid": "3985-gamedata.base",
+  "name": "Bull",
+  "playable": false
+ },
+ {
+  "sid": "43947-rebirth.mod",
+  "name": "Bull (domesticated)",
+  "playable": false
+ },
+ {
+  "sid": "42068-small_changes_otto.mod",
+  "name": "Cage Beast",
+  "playable": false
+ },
+ {
+  "sid": "2603-gamedata.base",
+  "name": "Cannibal",
+  "playable": false
+ },
+ {
+  "sid": "50523-rebirth.mod",
+  "name": "Cannibal Skav",
+  "playable": false
+ },
+ {
+  "sid": "56089-Newwworld.mod",
+  "name": "Crab",
+  "playable": false
+ },
+ {
+  "sid": "65260-Newwworld.mod",
+  "name": "Crimper",
+  "playable": false
+ },
+ {
+  "sid": "18915-small_changes_otto.mod",
+  "name": "Deadhive Prince",
+  "playable": false
+ },
+ {
+  "sid": "42031-rebirth.mod",
+  "name": "Deadhive Soldier",
+  "playable": false
+ },
+ {
+  "sid": "42027-rebirth.mod",
+  "name": "Deadhive Worker",
+  "playable": false
+ },
+ {
+  "sid": "55396-gamedata.base",
+  "name": "Fishman",
+  "playable": false
+ },
+ {
+  "sid": "3998-gamedata.base",
+  "name": "Garru",
+  "playable": false
+ },
+ {
+  "sid": "3992-gamedata.base",
+  "name": "Goat",
+  "playable": false
+ },
+ {
+  "sid": "43898-rebirth.mod",
+  "name": "Gorillo",
+  "playable": false
+ },
+ {
+  "sid": "57770-Newwworld.mod",
+  "name": "Hive Prince South Hive",
+  "playable": false
+ },
+ {
+  "sid": "57335-Newwworld.mod",
+  "name": "Hive Queen",
+  "playable": false
+ },
+ {
+  "sid": "57771-Newwworld.mod",
+  "name": "Hive Soldier Drone South Hive",
+  "playable": false
+ },
+ {
+  "sid": "57772-Newwworld.mod",
+  "name": "Hive Worker Drone South Hive",
+  "playable": false
+ },
+ {
+  "sid": "97570-Newwworld.mod",
+  "name": "Land Bat",
+  "playable": false
+ },
+ {
+  "sid": "3966-gamedata.base",
+  "name": "Leviathan",
+  "playable": false
+ },
+ {
+  "sid": "57778-Newwworld.mod",
+  "name": "P4 Unit",
+  "playable": false
+ },
+ {
+  "sid": "44910-rebirth.mod",
+  "name": "River Raptor",
+  "playable": false
+ },
+ {
+  "sid": "48689-rebirth.mod",
+  "name": "Robot Guard Spider",
+  "playable": false
+ },
+ {
+  "sid": "42070-small_changes_otto.mod",
+  "name": "Robot Spider Worker",
+  "playable": false
+ },
+ {
+  "sid": "57774-Newwworld.mod",
+  "name": "Screamer MkI",
+  "playable": false
+ },
+ {
+  "sid": "66529-Newwworld.mod",
+  "name": "Skeleton Log-Head MKII",
+  "playable": false
+ },
+ {
+  "sid": "1533504-Newwworld.mod",
+  "name": "Skeleton MKII Screamer",
+  "playable": false
+ },
+ {
+  "sid": "95870-Newwworld.mod",
+  "name": "Skeleton No-Head MkII ",
+  "playable": false
+ },
+ {
+  "sid": "65266-Newwworld.mod",
+  "name": "Skeleton P4MkII",
+  "playable": false
+ },
+ {
+  "sid": "56088-rebirth.mod",
+  "name": "Skimmer",
+  "playable": false
+ },
+ {
+  "sid": "50641-rebirth.mod",
+  "name": "Small Spider",
+  "playable": false
+ },
+ {
+  "sid": "57782-Newwworld.mod",
+  "name": "Soldierbot",
+  "playable": false
+ },
+ {
+  "sid": "43870-rebirth.mod",
+  "name": "Spider",
+  "playable": false
+ },
+ {
+  "sid": "42071-small_changes_otto.mod",
+  "name": "Swamp Raptor",
+  "playable": false
+ },
+ {
+  "sid": "3987-gamedata.base",
+  "name": "Swamp Turtle",
+  "playable": false
+ }
+]

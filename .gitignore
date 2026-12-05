@@ -1,0 +1,7 @@
+out/
+dist/
+*.obj
+*.pdb
+*.exp
+*.ilk
+*.lib
